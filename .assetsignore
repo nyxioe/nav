@@ -1,4 +1,2 @@
 .git
-wrangler.toml
-README.md
-.assetsignore
+.wrangler

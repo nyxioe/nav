@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "name": "樱语导航",
+  "categories": [
+    {"id": "common", "name": "常用", "icon": "⭐", "color": "#3FA98C"},
+    {"id": "anime", "name": "动漫追番", "icon": "🎌", "color": "#EE7E9D"},
+    {"id": "tools", "name": "工具效率", "icon": "🧰", "color": "#E6A23C"},
+    {"id": "dev", "name": "开发部署", "icon": "💻", "color": "#4C9BD6"},
+    {"id": "media", "name": "影音阅读", "icon": "🎬", "color": "#8E7CF2"},
+    {"id": "design", "name": "设计灵感", "icon": "🎨", "color": "#2BB3A3"}
+  ],
+  "sites": [
+    {"id": "baidu", "name": "百度", "url": "https://www.baidu.com/", "category": "common", "desc": "中文搜索与资讯", "keywords": "baidu 百度 搜索", "color": "#2932E1"},
+    {"id": "zhihu", "name": "知乎", "url": "https://www.zhihu.com/", "category": "common", "desc": "问答社区与专栏", "keywords": "zhihu 知乎 问答 专栏", "color": "#056DE8"},
+    {"id": "weibo", "name": "微博", "url": "https://weibo.com/", "category": "common", "desc": "热搜超话与动态", "keywords": "weibo 微博 热搜 超话", "color": "#E6162D"},
+    {"id": "taobao", "name": "淘宝", "url": "https://www.taobao.com/", "category": "common", "desc": "网购与周边淘货", "keywords": "taobao 淘宝 购物 周边", "color": "#FF5000"},
+
+    {"id": "bilibili", "name": "哔哩哔哩", "url": "https://www.bilibili.com/", "category": "anime", "desc": "追番弹幕与投稿", "keywords": "bilibili b站 哔哩哔哩 番剧 弹幕", "color": "#FB7299"},
+    {"id": "bangumi", "name": "Bangumi", "url": "https://bgm.tv/", "category": "anime", "desc": "番组评分与日历", "keywords": "bangumi bgm 番组 新番 日历 评分", "color": "#F0913A"},
+    {"id": "pixiv", "name": "Pixiv", "url": "https://www.pixiv.net/", "category": "anime", "desc": "插画与同人社区", "keywords": "pixiv 插画 画师 同人 p站", "color": "#0096FA"},
+    {"id": "moegirl", "name": "萌娘百科", "url": "https://zh.moegirl.org.cn/", "category": "anime", "desc": "二次元梗百科", "keywords": "moegirl 萌娘 百科 acg 梗", "color": "#52A76F"},
+    {"id": "bilibili-manga", "name": "哔哩哔哩漫画", "url": "https://manga.bilibili.com/", "category": "anime", "desc": "正版日漫国漫", "keywords": "bilibili 漫画 manga 漫读 国漫", "color": "#00A1D6"},
+
+    {"id": "deepl", "name": "DeepL 翻译", "url": "https://www.deepl.com/translator", "category": "tools", "desc": "精准自然的翻译", "keywords": "deepl 翻译 translate", "color": "#0F2B46"},
+    {"id": "youdao", "name": "有道翻译", "url": "https://fanyi.youdao.com/", "category": "tools", "desc": "中英日互译词典", "keywords": "youdao 有道 翻译 词典", "color": "#E2231A"},
+    {"id": "dida", "name": "滴答清单", "url": "https://dida365.com/", "category": "tools", "desc": "待办习惯与日程", "keywords": "dida 滴答 清单 待办 todo 日程", "color": "#4772FA"},
+    {"id": "notion", "name": "Notion", "url": "https://www.notion.com/", "category": "tools", "desc": "笔记与知识库", "keywords": "notion 笔记 文档 知识库", "color": "#1F1F1F"},
+    {"id": "excalidraw", "name": "Excalidraw", "url": "https://excalidraw.com/", "category": "tools", "desc": "手绘风白板草图", "keywords": "excalidraw 白板 画图 草图 流程图", "color": "#6965DB"},
+
+    {"id": "github", "name": "GitHub", "url": "https://github.com/", "category": "dev", "desc": "代码仓库与开源", "keywords": "github git 代码 开源 仓库", "color": "#24292F"},
+    {"id": "cloudflare", "name": "Cloudflare", "url": "https://dash.cloudflare.com/", "category": "dev", "desc": "域名与 Pages 部署", "keywords": "cloudflare pages workers 域名 cdn 部署", "color": "#F38020"},
+    {"id": "vercel", "name": "Vercel", "url": "https://vercel.com/dashboard", "category": "dev", "desc": "前端项目托管部署", "keywords": "vercel 部署 deploy 托管", "color": "#111111"},
+    {"id": "mdn", "name": "MDN Web Docs", "url": "https://developer.mozilla.org/zh-CN/", "category": "dev", "desc": "Web 前端权威文档", "keywords": "mdn 文档 html css javascript 前端", "color": "#1F6FEB"},
+    {"id": "astro", "name": "Astro", "url": "https://astro.build/", "category": "dev", "desc": "静态站点现代框架", "keywords": "astro 博客 静态 框架 文档", "color": "#FF5D01"},
+    {"id": "stackoverflow", "name": "Stack Overflow", "url": "https://stackoverflow.com/", "category": "dev", "desc": "编程问答与排错", "keywords": "stackoverflow 问答 编程 bug 报错", "color": "#F48024"},
+    {"id": "caniuse", "name": "Can I use", "url": "https://caniuse.com/", "category": "dev", "desc": "浏览器兼容性速查", "keywords": "caniuse 兼容性 css 浏览器 支持", "color": "#D64545"},
+
+    {"id": "douban-movie", "name": "豆瓣电影", "url": "https://movie.douban.com/", "category": "media", "desc": "新片评分与影评", "keywords": "douban 豆瓣 电影 影评 评分 剧集", "color": "#2E963D"},
+    {"id": "tencent-video", "name": "腾讯视频", "url": "https://v.qq.com/", "category": "media", "desc": "国漫剧集综艺", "keywords": "tencent 腾讯 视频 剧集 动漫 雪中悍刀行", "color": "#FF6A00"},
+    {"id": "iqiyi", "name": "爱奇艺", "url": "https://www.iqiyi.com/", "category": "media", "desc": "热门剧集与动漫", "keywords": "iqiyi 爱奇艺 剧集 电影 动漫", "color": "#00BE06"},
+    {"id": "weread", "name": "微信读书", "url": "https://weread.qq.com/", "category": "media", "desc": "出版书与网文书架", "keywords": "weread 微信读书 电子书 小说 书架", "color": "#2C6BF2"},
+    {"id": "qidian", "name": "起点中文网", "url": "https://www.qidian.com/", "category": "media", "desc": "网文原著与连载", "keywords": "qidian 起点 小说 网文 雪中悍刀行 连载 原著", "color": "#C62F2F"},
+
+    {"id": "dribbble", "name": "Dribbble", "url": "https://dribbble.com/", "category": "design", "desc": "设计作品与灵感", "keywords": "dribbble 设计 灵感 ui 作品", "color": "#EA4C89"},
+    {"id": "figma", "name": "Figma", "url": "https://www.figma.com/", "category": "design", "desc": "界面设计与原型", "keywords": "figma 设计 ui 原型 协作", "color": "#F24E1E"},
+    {"id": "zcool", "name": "站酷", "url": "https://www.zcool.com.cn/", "category": "design", "desc": "设计师作品教程", "keywords": "zcool 站酷 设计 灵感 教程", "color": "#D97706"},
+    {"id": "coolors", "name": "Coolors", "url": "https://coolors.co/", "category": "design", "desc": "一键生成清新配色", "keywords": "coolors 配色 调色板 palette 颜色", "color": "#3D5AFE"}
+  ]
+}
